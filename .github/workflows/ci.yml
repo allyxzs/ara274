@@ -1,0 +1,18 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  testes:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Testes (100% offline)
+        run: |
+          chmod +x bin/ara274
+          cargo test
+      - name: Demo, exemplo e gráfico byte a byte
+        run: |
+          cargo build --release
+          ./bin/ara274 demo > /dev/null
+          ./bin/ara274 vinculos exemplo/comunidade.json > /dev/null
+          ./bin/ara274 grafico /tmp/grafico-274.svg
+          diff assets/grafico.svg /tmp/grafico-274.svg
