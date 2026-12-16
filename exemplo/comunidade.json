@@ -1,0 +1,14 @@
+{
+  "fuso_origem": -3,
+  "membros": [
+    {"nome": "Ana", "pais_atual": "Espanha", "cidade_atual": "Madri", "origem": "Brasil", "fuso": 1,
+     "interesses": ["forró", "festa junina"],
+     "rituais": [{"nome": "Aniversário da mãe", "mes": 12, "dia": 20}]},
+    {"nome": "Bruno", "pais_atual": "Espanha", "cidade_atual": "Barcelona", "origem": "Brasil", "fuso": 1,
+     "interesses": ["forró", "futebol"],
+     "rituais": [{"nome": "Festa junina da comunidade", "mes": 6, "dia": 24}]},
+    {"nome": "Clara", "pais_atual": "Irlanda", "cidade_atual": "Dublin", "origem": "Brasil", "fuso": 0,
+     "interesses": ["futebol", "culinária brasileira"],
+     "rituais": [{"nome": "Natal por vídeo com a família", "mes": 12, "dia": 25}]}
+  ]
+}
