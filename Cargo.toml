@@ -1,0 +1,18 @@
+[package]
+name = "ara274"
+version = "1.0.0"
+edition = "2021"
+description = "ARA 274 Diáspora Conectada — vínculos de quem vive fora do país, local e sem crates externas"
+license = "MIT"
+
+[lib]
+name = "ara274"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ara274"
+path = "src/main.rs"
+
+[profile.release]
+opt-level = 3
+debug = false
